@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>人格可视化分析（实验5）</title>
+  </head>
+  <body class="max-w-7xl mx-auto">
+    <!-- 页面标题 -->
+    <h1 class="text-3xl font-bold text-center my-8 text-slate-800">大五人格+MBTI可视化分析</h1>
+
+    <!-- 图表容器布局：网格布局，适配多图表展示 -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+      <!-- MBTI雷达图容器：给唯一ID，用于挂载图表 -->
+      <div class="chart-container bg-white p-6 rounded-lg shadow">
+        <h2 class="chart-title text-xl">MBTI人格雷达图</h2>
+        <div id="mbtiRadar" style="width: 100%; height: 400px;"></div>
+      </div>
+
+      <!-- 大五-MBTI相关性热力图容器 -->
+      <div class="chart-container bg-white p-6 rounded-lg shadow">
+        <h2 class="chart-title text-xl">大五人格-MBTI相关性热力图</h2>
+        <div id="correlationHeatmap" style="width: 100%; height: 400px;"></div>
+      </div>
+    </div>
+
+    <!-- 预留大五人格直方图容器（组员B负责，先占位） -->
+    <div class="chart-container bg-white p-6 rounded-lg shadow mb-8">
+      <h2 class="chart-title text-xl">大五人格直方图</h2>
+      <div id="bigFiveHistogram" style="width: 100%; height: 400px;"></div>
+    </div>
+
+    <div class="mt-10">
+      <h3 class="text-xl font-bold text-gray-800 mb-4">大五人格散点图（Thinking vs Agreeableness）</h3>
+      <!-- 散点图容器：给唯一ID，方便D3选择器定位 -->
+      <div id="scatter-plot-container" class="w-full h-[500px] bg-white rounded-lg shadow-sm p-4"></div>
+    </div>
+
+    <div class="bg-blue-500 text-white p-4">测试Tailwind样式</div>
+
+    <!-- 引入JS入口文件（Vite默认配置，无需修改） -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

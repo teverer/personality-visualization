@@ -1,0 +1,14 @@
+
+
+/* 全局样式文件：引入Tailwind核心指令 */
+@tailwind base;    /* 基础样式（如默认字体、margin/padding重置） */
+@tailwind components;  /* 自定义组件样式（可后续扩展） */
+@tailwind utilities;   /* 工具类样式（如flex、text-center等） */
+
+/* 可选：添加全局基础样式（如页面背景、默认字体） */
+body {
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: #f8fafc;
+}

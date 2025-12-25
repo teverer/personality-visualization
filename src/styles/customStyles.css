@@ -1,0 +1,30 @@
+/* 自定义图表容器样式 */
+.chart-container {
+  transition: all 0.3s ease-in-out;
+}
+
+/* 图表容器hover效果 */
+.chart-container:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+/* 图表标题样式 */
+.chart-title {
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 16px;
+}
+
+
+
+/* src/styles/customStyles.css */
+#mbtiRadar {
+  transition: all 0.3s ease;
+}
+
+#mbtiRadar:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
